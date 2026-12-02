@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:02:00.173313Z",
+  "updated_at": "2026-12-02T11:08:13.324134Z",
   "streamers": [
     {
       "twitch": "Khnja",
@@ -3163,11 +3163,11 @@
         "active_spec_role": "TANK",
         "gender": "female",
         "faction": "alliance",
-        "achievement_points": 16405,
+        "achievement_points": 16415,
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/211/197380307-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-01T08:36:53.000Z",
+        "last_crawled_at": "2026-12-02T10:44:49.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Взбучкаю",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [
@@ -13806,11 +13806,11 @@
         "active_spec_role": "DPS",
         "gender": "female",
         "faction": "alliance",
-        "achievement_points": 8980,
+        "achievement_points": 8990,
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/192/190324928-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-11-30T18:36:43.000Z",
+        "last_crawled_at": "2026-12-01T15:52:46.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Эльпочита",
         "profile_banner": "classbanner_monk1",
         "mythic_plus_scores_by_season": [

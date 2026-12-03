@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:08:13.324134Z",
+  "updated_at": "2026-12-03T13:42:22.366584Z",
   "streamers": [
     {
       "twitch": "Khnja",
@@ -8408,11 +8408,11 @@
         "active_spec_role": "HEALING",
         "gender": "female",
         "faction": "horde",
-        "achievement_points": 13305,
+        "achievement_points": 13335,
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/twisting-nether/134/197354886-avatar.jpg?alt=/wow/static/images/2d/avatar/10-1.jpg",
         "region": "eu",
         "realm": "Twisting Nether",
-        "last_crawled_at": "2026-11-30T19:55:46.000Z",
+        "last_crawled_at": "2026-12-03T12:29:54.000Z",
         "profile_url": "https://raiderio.com/characters/eu/twisting-nether/Murlgmrlgrlg",
         "profile_banner": "hordebanner1",
         "mythic_plus_scores_by_season": [
@@ -11712,7 +11712,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/207/186498767-avatar.jpg?alt=/wow/static/images/2d/avatar/35-0.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-11-17T14:30:30.000Z",
+        "last_crawled_at": "2026-12-02T11:16:49.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Рупичка",
         "profile_banner": "hordebanner1",
         "mythic_plus_scores_by_season": [
@@ -13810,7 +13810,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/192/190324928-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-01T15:52:46.000Z",
+        "last_crawled_at": "2026-12-02T15:03:49.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Эльпочита",
         "profile_banner": "classbanner_monk1",
         "mythic_plus_scores_by_season": [
@@ -14855,11 +14855,11 @@
         "active_spec_role": "DPS",
         "gender": "male",
         "faction": "alliance",
-        "achievement_points": 25565,
+        "achievement_points": 25605,
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/244/186765556-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-11-24T11:09:31.000Z",
+        "last_crawled_at": "2026-12-03T12:44:49.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Линдал",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:03:18.848987Z",
+  "updated_at": "2026-12-05T08:16:26.816930Z",
   "streamers": [
     {
       "twitch": "Khnja",
@@ -3167,7 +3167,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/211/197380307-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-04T05:52:55.000Z",
+        "last_crawled_at": "2026-12-05T01:30:53.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Взбучкаю",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [
@@ -6310,11 +6310,11 @@
         "active_spec_role": "DPS",
         "gender": "female",
         "faction": "horde",
-        "achievement_points": 18950,
+        "achievement_points": 18960,
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/draenor/64/124938560-avatar.jpg?alt=/wow/static/images/2d/avatar/10-1.jpg",
         "region": "eu",
         "realm": "Draenor",
-        "last_crawled_at": "2026-12-01T08:06:58.000Z",
+        "last_crawled_at": "2026-12-05T00:02:50.000Z",
         "profile_url": "https://raiderio.com/characters/eu/draenor/Nevodkan",
         "profile_banner": "hordebanner2",
         "mythic_plus_scores_by_season": [
@@ -11712,7 +11712,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/207/186498767-avatar.jpg?alt=/wow/static/images/2d/avatar/35-0.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-02T11:16:49.000Z",
+        "last_crawled_at": "2026-12-05T00:14:58.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Рупичка",
         "profile_banner": "hordebanner1",
         "mythic_plus_scores_by_season": [
@@ -13810,7 +13810,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/192/190324928-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-03T14:00:50.000Z",
+        "last_crawled_at": "2026-12-05T00:14:57.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Эльпочита",
         "profile_banner": "classbanner_monk1",
         "mythic_plus_scores_by_season": [

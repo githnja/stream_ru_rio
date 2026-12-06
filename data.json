@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:12:01.662503Z",
+  "updated_at": "2026-12-06T13:50:42.893604Z",
   "streamers": [
     {
       "twitch": "Khnja",
@@ -2114,11 +2114,11 @@
         "active_spec_role": "TANK",
         "gender": "female",
         "faction": "alliance",
-        "achievement_points": 11835,
+        "achievement_points": 11880,
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/silvermoon/249/226356473-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
         "region": "eu",
         "realm": "Silvermoon",
-        "last_crawled_at": "2026-12-04T23:53:00.000Z",
+        "last_crawled_at": "2026-12-06T12:13:00.000Z",
         "profile_url": "https://raiderio.com/characters/eu/silvermoon/Shotta",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [

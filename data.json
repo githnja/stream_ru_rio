@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:32:08.967251Z",
+  "updated_at": "2026-12-12T04:00:17.658136Z",
   "streamers": [
     {
       "twitch": "Khnja",
@@ -6314,7 +6314,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/draenor/64/124938560-avatar.jpg?alt=/wow/static/images/2d/avatar/10-1.jpg",
         "region": "eu",
         "realm": "Draenor",
-        "last_crawled_at": "2026-12-11T08:51:38.000Z",
+        "last_crawled_at": "2026-12-12T03:55:33.000Z",
         "profile_url": "https://raiderio.com/characters/eu/draenor/Nevodkan",
         "profile_banner": "hordebanner2",
         "mythic_plus_scores_by_season": [
@@ -14859,7 +14859,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/244/186765556-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-09T14:10:36.000Z",
+        "last_crawled_at": "2026-12-11T12:39:42.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Линдал",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [

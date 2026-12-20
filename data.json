@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:40:01.668024Z",
+  "updated_at": "2026-12-20T16:00:28.949179Z",
   "streamers": [
     {
       "twitch": "Khnja",
@@ -14859,29 +14859,29 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/244/186765556-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-19T23:05:45.000Z",
+        "last_crawled_at": "2026-12-20T12:18:44.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Линдал",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [
           {
             "season": "season-mn-2",
             "scores": {
-              "all": 4137,
-              "dps": 4137,
+              "all": 4138.6,
+              "dps": 4138.6,
               "healer": 0,
               "tank": 0,
-              "spec_0": 4137,
+              "spec_0": 4138.6,
               "spec_1": 0,
               "spec_2": 0,
               "spec_3": 0
             },
             "segments": {
               "all": {
-                "score": 4137,
+                "score": 4138.6,
                 "color": "#f26b5b"
               },
               "dps": {
-                "score": 4137,
+                "score": 4138.6,
                 "color": "#f26b5b"
               },
               "healer": {
@@ -14893,7 +14893,7 @@
                 "color": "#ffffff"
               },
               "spec_0": {
-                "score": 4137,
+                "score": 4138.6,
                 "color": "#f26b5b"
               },
               "spec_1": {
@@ -14954,6 +14954,60 @@
               }
             ],
             "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/27442151-22-the-blinding-vale",
+            "spec": {
+              "id": 262,
+              "name": "Elemental",
+              "slug": "elemental",
+              "class_id": 7,
+              "role": "dps",
+              "is_melee": false,
+              "patch": "1.0.0",
+              "ordinal": 0
+            },
+            "role": "dps"
+          },
+          {
+            "dungeon": "Den of Nalorakk",
+            "short_name": "DON",
+            "mythic_level": 22,
+            "completed_at": "2026-12-20T11:42:57.000Z",
+            "clear_time_ms": 1744135,
+            "keystone_run_id": 27717984,
+            "par_time_ms": 1920999,
+            "num_keystone_upgrades": 1,
+            "map_challenge_mode_id": 586,
+            "zone_id": 16368,
+            "zone_expansion_id": 11,
+            "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_achievement_dungeon_proveyourworth.jpg",
+            "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion11/base/den-of-nalorakk.jpg",
+            "score": 518.4,
+            "affixes": [
+              {
+                "id": 9,
+                "name": "Tyrannical",
+                "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
+                "icon": "achievement_boss_archaedas",
+                "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
+                "wowhead_url": "https://wowhead.com/affix=9"
+              },
+              {
+                "id": 10,
+                "name": "Fortified",
+                "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
+                "icon": "ability_toughness",
+                "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
+                "wowhead_url": "https://wowhead.com/affix=10"
+              },
+              {
+                "id": 147,
+                "name": "Xal'atath's Guile",
+                "description": "Xal'atath betrays players, revoking her bargains while making deaths subtract 15 seconds from time remaining.",
+                "icon": "ability_racial_chillofnight",
+                "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_racial_chillofnight.jpg",
+                "wowhead_url": "https://wowhead.com/affix=147"
+              }
+            ],
+            "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/27717984-22-den-of-nalorakk",
             "spec": {
               "id": 262,
               "name": "Elemental",
@@ -15170,60 +15224,6 @@
               }
             ],
             "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/24503285-22-murder-row",
-            "spec": {
-              "id": 262,
-              "name": "Elemental",
-              "slug": "elemental",
-              "class_id": 7,
-              "role": "dps",
-              "is_melee": false,
-              "patch": "1.0.0",
-              "ordinal": 0
-            },
-            "role": "dps"
-          },
-          {
-            "dungeon": "Den of Nalorakk",
-            "short_name": "DON",
-            "mythic_level": 22,
-            "completed_at": "2026-10-25T17:57:13.000Z",
-            "clear_time_ms": 1827912,
-            "keystone_run_id": 22997545,
-            "par_time_ms": 1920999,
-            "num_keystone_upgrades": 1,
-            "map_challenge_mode_id": 586,
-            "zone_id": 16368,
-            "zone_expansion_id": 11,
-            "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_achievement_dungeon_proveyourworth.jpg",
-            "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion11/base/den-of-nalorakk.jpg",
-            "score": 516.8,
-            "affixes": [
-              {
-                "id": 9,
-                "name": "Tyrannical",
-                "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
-                "icon": "achievement_boss_archaedas",
-                "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
-                "wowhead_url": "https://wowhead.com/affix=9"
-              },
-              {
-                "id": 10,
-                "name": "Fortified",
-                "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
-                "icon": "ability_toughness",
-                "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
-                "wowhead_url": "https://wowhead.com/affix=10"
-              },
-              {
-                "id": 147,
-                "name": "Xal'atath's Guile",
-                "description": "Xal'atath betrays players, revoking her bargains while making deaths subtract 15 seconds from time remaining.",
-                "icon": "ability_racial_chillofnight",
-                "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_racial_chillofnight.jpg",
-                "wowhead_url": "https://wowhead.com/affix=147"
-              }
-            ],
-            "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/22997545-22-den-of-nalorakk",
             "spec": {
               "id": 262,
               "name": "Elemental",

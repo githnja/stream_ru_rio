@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:44:25.198426Z",
+  "updated_at": "2026-12-20T10:40:01.668024Z",
   "streamers": [
     {
       "twitch": "Khnja",
@@ -4216,7 +4216,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/151/193857943-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-19T19:32:44.000Z",
+        "last_crawled_at": "2026-12-20T06:58:44.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Темканайк",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [
@@ -6314,29 +6314,29 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/draenor/64/124938560-avatar.jpg?alt=/wow/static/images/2d/avatar/10-1.jpg",
         "region": "eu",
         "realm": "Draenor",
-        "last_crawled_at": "2026-12-19T02:33:49.000Z",
+        "last_crawled_at": "2026-12-20T08:49:45.000Z",
         "profile_url": "https://raiderio.com/characters/eu/draenor/Nevodkan",
         "profile_banner": "hordebanner2",
         "mythic_plus_scores_by_season": [
           {
             "season": "season-mn-2",
             "scores": {
-              "all": 4115.2,
-              "dps": 4115.2,
+              "all": 4116.6,
+              "dps": 4116.6,
               "healer": 0,
               "tank": 0,
-              "spec_0": 4115.2,
+              "spec_0": 4116.6,
               "spec_1": 0,
               "spec_2": 0,
               "spec_3": 0
             },
             "segments": {
               "all": {
-                "score": 4115.2,
+                "score": 4116.6,
                 "color": "#f16961"
               },
               "dps": {
-                "score": 4115.2,
+                "score": 4116.6,
                 "color": "#f16961"
               },
               "healer": {
@@ -6348,7 +6348,7 @@
                 "color": "#ffffff"
               },
               "spec_0": {
-                "score": 4115.2,
+                "score": 4116.6,
                 "color": "#f16961"
               },
               "spec_1": {
@@ -6749,9 +6749,9 @@
             "dungeon": "Den of Nalorakk",
             "short_name": "DON",
             "mythic_level": 21,
-            "completed_at": "2026-10-23T04:06:47.000Z",
-            "clear_time_ms": 1799881,
-            "keystone_run_id": 22322674,
+            "completed_at": "2026-12-20T02:24:10.000Z",
+            "clear_time_ms": 1729182,
+            "keystone_run_id": 27711146,
             "par_time_ms": 1920999,
             "num_keystone_upgrades": 1,
             "map_challenge_mode_id": 586,
@@ -6759,7 +6759,7 @@
             "zone_expansion_id": 11,
             "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_achievement_dungeon_proveyourworth.jpg",
             "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion11/base/den-of-nalorakk.jpg",
-            "score": 502.3,
+            "score": 503.7,
             "affixes": [
               {
                 "id": 9,
@@ -6786,7 +6786,7 @@
                 "wowhead_url": "https://wowhead.com/affix=147"
               }
             ],
-            "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/22322674-21-den-of-nalorakk",
+            "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/27711146-21-den-of-nalorakk",
             "spec": {
               "id": 577,
               "name": "Havoc",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:30:14.443518Z",
+  "updated_at": "2026-12-21T09:34:55.049517Z",
   "streamers": [
     {
       "twitch": "Khnja",
@@ -3163,11 +3163,11 @@
         "active_spec_role": "TANK",
         "gender": "female",
         "faction": "alliance",
-        "achievement_points": 16435,
+        "achievement_points": 16460,
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/211/197380307-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-14T01:59:42.000Z",
+        "last_crawled_at": "2026-12-21T05:39:56.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Взбучкаю",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [
@@ -14859,7 +14859,7 @@
         "thumbnail_url": "https://render.worldofwarcraft.com/eu/character/howling-fjord/244/186765556-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
         "region": "eu",
         "realm": "Howling Fjord",
-        "last_crawled_at": "2026-12-20T12:18:44.000Z",
+        "last_crawled_at": "2026-12-21T02:46:47.000Z",
         "profile_url": "https://raiderio.com/characters/eu/howling-fjord/Линдал",
         "profile_banner": "alliancebanner1",
         "mythic_plus_scores_by_season": [
